@@ -1,0 +1,6 @@
+{
+  "name": "We Are Friends",
+  "description": "A localized, secure real-time messaging workspace styled after popular messenger systems, built with Jetpack Compose and local persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
